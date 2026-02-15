@@ -22,7 +22,6 @@ export const testimonialImages = [
   '/images/testimonials/david-y-ana.png',
   '/images/testimonials/cristina.png',
   '/images/testimonials/erik.png',
-  '/images/testimonials/sofia.png',
   '/images/testimonials/carmen.png',
   '/images/testimonials/javier.png',
   '/images/testimonials/miguel-y-laura.png',
@@ -34,7 +33,6 @@ export const testimonialImages = [
   '/images/testimonials/roberto-y-daniel.png',
   '/images/testimonials/pablo.png',
   '/images/testimonials/fernando-y-teresa.png',
-  '/images/testimonials/alvaro-y-sara.jpg',
   '/images/testimonials/valentina.jpg',
   '/images/testimonials/marco.jpg',
 ];
@@ -79,14 +77,6 @@ export const testimonials: Testimonial[] = [
     image: '/images/testimonials/erik.png',
     kittenName: 'Thor',
     text: "Thor es un gatito Maine Coon con una energía increíble. Es juguetón, cariñoso y ya domina el rascador. Se nota que en Criadero Castellano crían a sus gatitos con mucho amor. La mejor decisión que he tomado."
-  },
-  {
-    name: 'Sofía L.',
-    location: 'Málaga',
-    rating: 5,
-    image: '/images/testimonials/sofia.png',
-    kittenName: 'Cleo',
-    text: "Cleo es mi pequeña Sphynx y es absolutamente adorable. Llegó en perfectas condiciones y con todo el papeleo en orden. El equipo fue muy atento y siempre disponible para resolver mis dudas. Estoy enamorada de mi gatita."
   },
   {
     name: 'Carmen D.',
@@ -177,14 +167,6 @@ export const testimonials: Testimonial[] = [
     text: "Tigre es un gatito naranja con una personalidad increíble. Es cariñoso con toda la familia y se lleva genial con los niños. Es nuestro segundo gatito de Criadero Castellano y la experiencia ha sido igual de maravillosa."
   },
   {
-    name: 'Álvaro y Sara K.',
-    location: 'Barcelona',
-    rating: 5,
-    image: '/images/testimonials/alvaro-y-sara.jpg',
-    kittenName: 'Calabaza',
-    text: "Calabaza es nuestro gatito naranja con su jersey verde y es la cosa más adorable del mundo. Lo recogimos en el aeropuerto y desde entonces no hemos dejado de sonreír. Criadero Castellano hizo que todo fuera perfecto."
-  },
-  {
     name: 'Valentina R.',
     location: 'Sevilla',
     rating: 5,
@@ -242,14 +224,6 @@ export const testimonialPreviews: TestimonialPreview[] = [
     text: "Thor tiene una energía increíble. Se nota que en Criadero Castellano crían a sus gatitos con mucho amor. La mejor decisión que he tomado.",
     location: 'Bilbao',
     timeAgo: 'hace 2 semanas'
-  },
-  {
-    initials: 'SL',
-    name: 'Sofía L.',
-    rating: 5,
-    text: "Cleo es absolutamente adorable. Llegó en perfectas condiciones y con todo el papeleo en orden. Estoy enamorada de mi gatita.",
-    location: 'Málaga',
-    timeAgo: 'hace 5 semanas'
   },
   {
     initials: 'CD',
@@ -338,14 +312,6 @@ export const testimonialPreviews: TestimonialPreview[] = [
     text: "Tigre es cariñoso con toda la familia. Es nuestro segundo gatito de Criadero Castellano y la experiencia ha sido igual de maravillosa.",
     location: 'Madrid',
     timeAgo: 'hace 1 mes'
-  },
-  {
-    initials: 'AS',
-    name: 'Álvaro y Sara K.',
-    rating: 5,
-    text: "Calabaza es la cosa más adorable del mundo. Lo recogimos en el aeropuerto y no hemos dejado de sonreír. Todo fue perfecto.",
-    location: 'Barcelona',
-    timeAgo: 'hace 3 semanas'
   },
   {
     initials: 'VR',
