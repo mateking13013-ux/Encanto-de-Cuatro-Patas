@@ -1,6 +1,6 @@
 ---
 // TestimonialsPreview component
-import { testimonialPreviews, testimonialImages } from '../data/testimonials';
+import { testimonialPreviews } from '../data/testimonials';
 ---
 
 <section class="testimonials-section">
@@ -10,15 +10,12 @@ import { testimonialPreviews, testimonialImages } from '../data/testimonials';
         <img src="/images/image.png" alt="Google Reviews 5 Stars">
       </div>
       <h2 class="section-title">Lo Que Dicen Nuestras Familias</h2>
-      <p class="section-subtitle">Lee las opiniones de familias felices con sus gatitos</p>
+      <p class="section-subtitle">Lee las opiniones de familias felices con sus cachorros</p>
     </div>
 
     <div class="testimonials-masonry">
       {testimonialPreviews.map((t, index) => (
         <div class="testimonial-card">
-          <div class="card-image">
-            <img src={testimonialImages[index % testimonialImages.length]} alt={`Gatito de ${t.name}`} loading="lazy">
-          </div>
           <div class="card-content">
             <div class="card-header">
               <div class="avatar">
@@ -48,7 +45,7 @@ import { testimonialPreviews, testimonialImages } from '../data/testimonials';
 
             <div class="card-footer">
               <img src="/images/image copy.png" alt="Google" class="google-icon">
-              <span class="business-name">Criadero Castellano</span>
+              <span class="business-name">Encanto de Cuatro Patas</span>
             </div>
           </div>
         </div>
@@ -112,22 +109,6 @@ import { testimonialPreviews, testimonialImages } from '../data/testimonials';
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
     border: 1px solid #e8e8e8;
     margin-bottom: 1.5rem;
-  }
-
-  .card-image {
-    width: 100%;
-    overflow: hidden;
-  }
-
-  .card-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    transition: transform 0.3s ease;
-  }
-
-  .testimonial-card:hover .card-image img {
-    transform: scale(1.05);
   }
 
   .card-content {

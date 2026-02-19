@@ -1,40 +1,40 @@
 ---
-// ContactPopup component - Modal popup for contacting about kittens
+// ContactPopup component - Modal popup for contacting about puppies
 ---
 
 <div id="contact-popup" class="popup-overlay" aria-hidden="true">
   <div class="popup-container">
     <button class="popup-close" aria-label="Close popup">&times;</button>
 
-    <div class="popup-kitten-preview" id="popup-kitten-preview" style="display: none;">
-      <div class="kitten-preview-image">
-        <img id="popup-kitten-image" src="" alt="Gatito">
+    <div class="popup-puppy-preview" id="popup-puppy-preview" style="display: none;">
+      <div class="puppy-preview-image">
+        <img id="popup-puppy-image" src="" alt="Cachorro">
       </div>
-      <div class="kitten-preview-info">
-        <span class="kitten-status-badge">Disponible</span>
-        <h3 id="popup-kitten-title">Nombre del Gatito</h3>
-        <p id="popup-kitten-details">Detalles</p>
-        <div class="kitten-price-row">
-          <span class="kitten-price" id="popup-kitten-price">500 &euro;</span>
-          <span class="kitten-includes">Incluye documentación y kit de inicio</span>
+      <div class="puppy-preview-info">
+        <span class="puppy-status-badge">Disponible</span>
+        <h3 id="popup-puppy-title">Nombre del Cachorro</h3>
+        <p id="popup-puppy-details">Detalles</p>
+        <div class="puppy-price-row">
+          <span class="puppy-price" id="popup-puppy-price">500 &euro;</span>
+          <span class="puppy-includes">Incluye documentación y kit de inicio</span>
         </div>
-        <div class="kitten-guarantee">
+        <div class="puppy-guarantee">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
-          <span>Garantía de Salud de 1 Año</span>
+          <span>Garantía de Salud de 2 Años</span>
         </div>
       </div>
     </div>
 
     <div class="popup-header">
-      <h2 class="popup-title">Adoptar a <span id="popup-kitten-name">Este Gatito</span></h2>
-      <p class="popup-subtitle">Rellena el formulario y te contactaremos con los próximos pasos para llevar este gatito a casa.</p>
+      <h2 class="popup-title">Adoptar a <span id="popup-puppy-name">Este Cachorro</span></h2>
+      <p class="popup-subtitle">Rellena el formulario y te contactaremos con los próximos pasos para llevar este cachorro a casa.</p>
     </div>
 
     <form id="popup-contact-form" class="popup-form">
       <input type="hidden" name="access_key" value="72250639-6e41-40b9-a622-4db67b0a16ff">
-      <input type="hidden" name="subject" id="form-subject" value="Consulta de Gatito">
-      <input type="hidden" name="from_name" value="Criadero Castellano">
-      <input type="hidden" name="Gatito_Interesado" id="form-kitten-name" value="">
+      <input type="hidden" name="subject" id="form-subject" value="Consulta de Cachorro">
+      <input type="hidden" name="from_name" value="Encanto de Cuatro Patas">
+      <input type="hidden" name="Cachorro_Interesado" id="form-puppy-name" value="">
       <input type="hidden" name="Source_Page" id="form-source-page" value="">
 
       <div class="form-row">
@@ -82,42 +82,42 @@
 </div>
 
 <script is:inline>
-  function openContactPopup(kittenName, kittenImage, kittenDetails, kittenPrice) {
+  function openContactPopup(puppyName, puppyImage, puppyDetails, puppyPrice) {
     const popup = document.getElementById('contact-popup');
-    const kittenNameSpan = document.getElementById('popup-kitten-name');
+    const puppyNameSpan = document.getElementById('popup-puppy-name');
     const formSubject = document.getElementById('form-subject');
-    const formKittenName = document.getElementById('form-kitten-name');
+    const formPuppyName = document.getElementById('form-puppy-name');
     const formSourcePage = document.getElementById('form-source-page');
-    const kittenPreview = document.getElementById('popup-kitten-preview');
-    const kittenImageEl = document.getElementById('popup-kitten-image');
-    const kittenTitle = document.getElementById('popup-kitten-title');
-    const kittenDetailsEl = document.getElementById('popup-kitten-details');
+    const puppyPreview = document.getElementById('popup-puppy-preview');
+    const puppyImageEl = document.getElementById('popup-puppy-image');
+    const puppyTitle = document.getElementById('popup-puppy-title');
+    const puppyDetailsEl = document.getElementById('popup-puppy-details');
 
     // Set source page URL
     formSourcePage.value = window.location.href;
 
-    if (kittenName) {
-      kittenNameSpan.textContent = kittenName;
-      formSubject.value = `Solicitud de Adopción: ${kittenName} - Criadero Castellano`;
-      formKittenName.value = kittenName;
+    if (puppyName) {
+      puppyNameSpan.textContent = puppyName;
+      formSubject.value = `Solicitud de Adopción: ${puppyName} - Encanto de Cuatro Patas`;
+      formPuppyName.value = puppyName;
     } else {
-      kittenNameSpan.textContent = 'Nuestros Gatitos';
-      formSubject.value = 'Nueva Consulta - Criadero Castellano';
-      formKittenName.value = 'Consulta General';
+      puppyNameSpan.textContent = 'Nuestros Cachorros';
+      formSubject.value = 'Nueva Consulta - Encanto de Cuatro Patas';
+      formPuppyName.value = 'Consulta General';
     }
 
-    // Show kitten preview if image provided
-    if (kittenImage) {
-      kittenImageEl.src = kittenImage;
-      kittenImageEl.alt = kittenName;
-      kittenTitle.textContent = kittenName;
-      kittenDetailsEl.textContent = kittenDetails || '';
-      if (kittenPrice) {
-        document.getElementById('popup-kitten-price').textContent = kittenPrice.toLocaleString('de-DE') + ' €';
+    // Show puppy preview if image provided
+    if (puppyImage) {
+      puppyImageEl.src = puppyImage;
+      puppyImageEl.alt = puppyName;
+      puppyTitle.textContent = puppyName;
+      puppyDetailsEl.textContent = puppyDetails || '';
+      if (puppyPrice) {
+        document.getElementById('popup-puppy-price').textContent = puppyPrice.toLocaleString('de-DE') + ' €';
       }
-      kittenPreview.style.display = 'flex';
+      puppyPreview.style.display = 'flex';
     } else {
-      kittenPreview.style.display = 'none';
+      puppyPreview.style.display = 'none';
     }
 
     popup.setAttribute('aria-hidden', 'false');
@@ -214,18 +214,18 @@
     padding: 1rem;
   }
 
-  .popup-kitten-preview {
+  .popup-puppy-preview {
     display: flex;
     align-items: flex-start;
     gap: 1.25rem;
-    background: #F0F4F8;
+    background: #F5F0FA;
     border-radius: 12px;
     padding: 1.25rem;
     margin-bottom: 1.5rem;
-    border: 2px solid #1B2A4A;
+    border: 2px solid #5C00B5;
   }
 
-  .kitten-preview-image {
+  .puppy-preview-image {
     width: 180px;
     height: 180px;
     border-radius: 12px;
@@ -234,19 +234,19 @@
     box-shadow: 0 4px 12px rgba(0,0,0,0.15);
   }
 
-  .kitten-preview-image img {
+  .puppy-preview-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
   }
 
-  .kitten-preview-info {
+  .puppy-preview-info {
     flex: 1;
   }
 
-  .kitten-status-badge {
+  .puppy-status-badge {
     display: inline-block;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     font-size: 0.7rem;
     font-weight: 700;
@@ -256,21 +256,21 @@
     margin-bottom: 0.5rem;
   }
 
-  .kitten-preview-info h3 {
+  .puppy-preview-info h3 {
     font-size: 1.35rem;
     font-weight: 700;
-    color: #1B2A4A;
+    color: #5C00B5;
     margin: 0 0 0.25rem;
   }
 
-  .kitten-preview-info p {
+  .puppy-preview-info p {
     font-size: 0.9rem;
     color: #555;
     margin: 0 0 0.75rem;
     line-height: 1.4;
   }
 
-  .kitten-price-row {
+  .puppy-price-row {
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -278,27 +278,27 @@
     flex-wrap: wrap;
   }
 
-  .kitten-price {
+  .puppy-price {
     font-size: 1.25rem;
     font-weight: 800;
     color: #2a2a2a;
   }
 
-  .kitten-includes {
+  .puppy-includes {
     font-size: 0.75rem;
     color: #888;
   }
 
-  .kitten-guarantee {
+  .puppy-guarantee {
     display: flex;
     align-items: center;
     gap: 0.4rem;
-    color: #1B2A4A;
+    color: #5C00B5;
     font-size: 0.8rem;
     font-weight: 600;
   }
 
-  .kitten-guarantee svg {
+  .puppy-guarantee svg {
     width: 16px;
     height: 16px;
   }
@@ -345,7 +345,7 @@
   }
 
   .popup-close:hover {
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
   }
 
@@ -362,7 +362,7 @@
   }
 
   .popup-title span {
-    color: #1B2A4A;
+    color: #5C00B5;
   }
 
   .popup-subtitle {
@@ -411,7 +411,7 @@
   .form-group input:focus,
   .form-group textarea:focus {
     outline: none;
-    border-color: #1B2A4A;
+    border-color: #5C00B5;
     box-shadow: 0 0 0 3px rgba(9, 81, 54, 0.1);
   }
 
@@ -421,7 +421,7 @@
   }
 
   .popup-submit {
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     border: none;
     padding: 1rem 2rem;
@@ -434,7 +434,7 @@
   }
 
   .popup-submit:hover {
-    background: #2E8B8B;
+    background: #E8A838;
   }
 
   .popup-submit:disabled {
@@ -450,7 +450,7 @@
   .success-icon {
     width: 60px;
     height: 60px;
-    background: #1B2A4A;
+    background: #5C00B5;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -476,7 +476,7 @@
   }
 
   .popup-close-btn {
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     border: none;
     padding: 0.75rem 2rem;
@@ -488,7 +488,7 @@
   }
 
   .popup-close-btn:hover {
-    background: #2E8B8B;
+    background: #E8A838;
   }
 
   @media (max-width: 600px) {

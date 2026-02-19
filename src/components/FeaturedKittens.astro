@@ -1,33 +1,32 @@
 ---
-// FeaturedKittens component - displays featured kittens from various breeds
-const featuredKittens = [
-  { name: 'Bridget', breed: 'British Shorthair', image: '/images/gatitos/british-shorthair/bridget.webp' },
-  { name: 'Enzo', breed: 'Maine Coon', image: '/images/gatitos/maine-coon/enzo.jpg' },
-  { name: 'Larimar', breed: 'Azul Ruso', image: '/images/gatitos/azul-ruso/larimar.webp' },
-  { name: 'Casandra', breed: 'Ragdoll', image: '/images/gatitos/ragdoll/casandra.jpg' },
-  { name: 'Alexia', breed: 'Sphynx', image: '/images/gatitos/sphynx/alexia.jpg' },
+// FeaturedKittens component - displays featured puppies from various breeds
+const featuredPuppies = [
+  { name: 'Chubbs', breed: 'Shihpoo', image: '/images/cachorros/shihpoo/chubbs.jpg' },
+  { name: 'Bella', breed: 'Cavapoo', image: '/images/cachorros/cavapoo/bella.jpg' },
+  { name: 'Martha', breed: 'Maltipoo', image: '/images/cachorros/maltipoo/martha.jpg' },
+  { name: 'Diamond', breed: 'Caniche Toy', image: '/images/cachorros/caniche-toy/diamond.png' },
 ];
 ---
 
 <section class="featured-section">
   <div class="section-header">
     <h2 class="section-title">
-      Conoce Nuestros Gatitos
-      <span class="cat-icon">🐱</span>
+      Conoce Nuestros Cachorros
+      <span class="cat-icon">🐶</span>
     </h2>
-    <p class="section-subtitle">Adorables gatitos de raza buscando su hogar para siempre</p>
+    <p class="section-subtitle">Adorables cachorros de raza buscando su hogar para siempre</p>
   </div>
 
   <div class="kittens-container">
     <div class="kittens-grid">
-      {featuredKittens.map((kitten) => (
+      {featuredPuppies.map((puppy) => (
         <article class="kitten-card">
           <div class="card-image">
-            <span class="breed-badge">{kitten.breed}</span>
-            <img src={kitten.image} alt={kitten.name} loading="lazy">
+            <span class="breed-badge">{puppy.breed}</span>
+            <img src={puppy.image} alt={puppy.name} loading="lazy">
           </div>
           <div class="card-content">
-            <h3 class="kitten-name">{kitten.name}</h3>
+            <h3 class="kitten-name">{puppy.name}</h3>
             <div class="card-stats">
               <span>Disponible</span>
               <span>Listo Ahora</span>
@@ -46,7 +45,7 @@ const featuredKittens = [
   .featured-section {
     display: block;
     font-family: var(--font-family, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif);
-    background: linear-gradient(135deg, #1B2A4A 0%, #152238 100%);
+    background: #5C00B5;
     padding: 3rem 1.5rem;
     position: relative;
   }
@@ -85,7 +84,7 @@ const featuredKittens = [
 
   .kittens-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 1.25rem;
   }
 
@@ -122,7 +121,7 @@ const featuredKittens = [
     position: absolute;
     top: 1rem;
     left: 1rem;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.3rem 0.6rem;
     border-radius: 6px;
@@ -139,7 +138,7 @@ const featuredKittens = [
   .kitten-name {
     font-size: 1.1rem;
     font-weight: 700;
-    color: #1B2A4A;
+    color: #5C00B5;
     margin: 0 0 0.5rem;
   }
 
@@ -154,7 +153,7 @@ const featuredKittens = [
   .btn-contact {
     display: block;
     width: 100%;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.5rem;
     border: none;
@@ -168,17 +167,13 @@ const featuredKittens = [
   }
 
   .btn-contact:hover {
-    background: #2E8B8B;
+    background: #E8A838;
   }
 
   @media (max-width: 1200px) {
     .kittens-grid {
       grid-template-columns: repeat(4, 1fr);
       gap: 1rem;
-    }
-
-    .kitten-card:nth-child(5) {
-      display: none;
     }
 
     .card-image {
@@ -188,12 +183,7 @@ const featuredKittens = [
 
   @media (max-width: 900px) {
     .kittens-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-
-    .kitten-card:nth-child(4),
-    .kitten-card:nth-child(5) {
-      display: none;
+      grid-template-columns: repeat(2, 1fr);
     }
 
     .card-image {
@@ -213,12 +203,6 @@ const featuredKittens = [
     .kittens-grid {
       grid-template-columns: repeat(2, 1fr);
       gap: 0.75rem;
-    }
-
-    .kitten-card:nth-child(3),
-    .kitten-card:nth-child(4),
-    .kitten-card:nth-child(5) {
-      display: none;
     }
 
     .card-image {

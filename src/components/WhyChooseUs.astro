@@ -3,13 +3,13 @@
 const features = [
   {
     icon: `<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-5.5-2.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm11 0c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm-8.5-4c.83 0 1.5-.67 1.5-1.5S9.83 10.5 9 10.5s-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm6 0c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm-3-3c.83 0 1.5-.67 1.5-1.5S12.83 8 12 8s-1.5.67-1.5 1.5.67 1.5 1.5 1.5z"/></svg>`,
-    title: 'Gatitos Sanos',
-    description: 'Todos nuestros gatitos están revisados por veterinarios, vacunados y cuentan con una garantía de salud completa.'
+    title: 'Cachorros Sanos',
+    description: 'Todos nuestros cachorros están revisados por veterinarios, vacunados y cuentan con una garantía de salud completa.'
   },
   {
     icon: `<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`,
     title: 'Criados en Familia',
-    description: 'Nuestros gatitos se crían en un hogar familiar, asegurando que estén bien socializados, seguros y listos para la vida en familia.'
+    description: 'Nuestros cachorros se crían en un hogar familiar, asegurando que estén bien socializados, seguros y listos para la vida en familia.'
   },
   {
     icon: `<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>`,
@@ -19,7 +19,7 @@ const features = [
   {
     icon: `<svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>`,
     title: 'Documentación Completa',
-    description: 'Cada gatito incluye registros de vacunación, certificados de salud y documentación de pedigree.'
+    description: 'Cada cachorro incluye registros de vacunación, certificados de salud y documentación completa.'
   }
 ];
 
@@ -34,8 +34,8 @@ const stats = [
   <div class="section-container">
     <div class="section-header">
       <span class="section-badge">Por Qué Nosotros</span>
-      <h2 class="section-title">¿Por Qué Elegir <span>Criadero Castellano</span>?</h2>
-      <p class="section-subtitle">Nos dedicamos a conectar familias con gatitos de raza sanos, felices y llenos de amor.</p>
+      <h2 class="section-title">¿Por Qué Elegir <span>Encanto de Cuatro Patas</span>?</h2>
+      <p class="section-subtitle">Nos dedicamos a conectar familias con cachorros de raza sanos, felices y llenos de amor.</p>
     </div>
 
     <div class="features-grid">
@@ -51,7 +51,7 @@ const stats = [
     <div class="promise-section">
       <div class="promise-content">
         <h3 class="promise-title">Nuestra Promesa</h3>
-        <p class="promise-text">Cada gatito sale de nuestro hogar con amor, cuidado adecuado y las bases para una vida maravillosa. Tratamos a cada gatito como parte de nuestra propia familia hasta que se convierte en parte de la tuya.</p>
+        <p class="promise-text">Cada cachorro sale de nuestro hogar con amor, cuidado adecuado y las bases para una vida maravillosa. Tratamos a cada cachorro como parte de nuestra propia familia hasta que se convierte en parte de la tuya.</p>
       </div>
       <div class="stats-grid">
         {stats.map((stat) => (
@@ -85,7 +85,7 @@ const stats = [
 
   .section-badge {
     display: inline-block;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.4rem 1rem;
     border-radius: 50px;
@@ -102,7 +102,7 @@ const stats = [
   }
 
   .section-title span {
-    color: #1B2A4A;
+    color: #5C00B5;
   }
 
   .section-subtitle {
@@ -121,7 +121,7 @@ const stats = [
   }
 
   .feature-card {
-    background: #F0F4F8;
+    background: #F5F0FA;
     border-radius: 16px;
     padding: 1.75rem;
     text-align: center;
@@ -136,7 +136,7 @@ const stats = [
   .feature-icon {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, #1B2A4A, #1B2A4A);
+    background: rgba(232, 168, 56, 0.1);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -147,7 +147,7 @@ const stats = [
   .feature-icon :global(svg) {
     width: 28px;
     height: 28px;
-    fill: white;
+    fill: #E8A838;
   }
 
   .feature-title {
@@ -165,7 +165,7 @@ const stats = [
   }
 
   .promise-section {
-    background: linear-gradient(135deg, #1B2A4A, #1B2A4A);
+    background: #5C00B5;
     border-radius: 20px;
     padding: 2.5rem;
     display: grid;

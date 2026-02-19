@@ -5,7 +5,7 @@ import KittenCard from '../../components/KittenCard.astro';
 import TestimonialsPreview from '../../components/TestimonialsPreview.astro';
 import ContactPopup from '../../components/ContactPopup.astro';
 import { breeds } from '../../data/breeds';
-import { getKittensByBreed } from '../../data/kittens';
+import { getPuppiesByBreed } from '../../data/puppies';
 
 export function getStaticPaths() {
   return breeds.map(breed => ({
@@ -15,18 +15,18 @@ export function getStaticPaths() {
 }
 
 const { breed } = Astro.props;
-const breedKittens = getKittensByBreed(breed.id);
+const breedPuppies = getPuppiesByBreed(breed.id);
 ---
 
 <BaseLayout
-  title={`${breed.name} — Gatitos Disponibles | Criadero Castellano`}
-  description={`Descubre nuestros gatitos ${breed.name} disponibles. ${breed.description.substring(0, 120)}...`}
-  keywords={`${breed.name}, gatitos ${breed.name}, criadero ${breed.name} España, comprar ${breed.name}`}
-  ogTitle={`Gatitos ${breed.name} | Criadero Castellano`}
-  ogDescription={`${breedKittens.length} gatitos ${breed.name} disponibles. Criados con amor, con garantía de salud y documentación completa.`}
+  title={`${breed.name} — Cachorros Disponibles | Encanto de Cuatro Patas`}
+  description={`Descubre nuestros cachorros ${breed.name} disponibles. ${breed.description.substring(0, 120)}...`}
+  keywords={`${breed.name}, cachorros ${breed.name}, criadero ${breed.name} España, comprar ${breed.name}`}
+  ogTitle={`Cachorros ${breed.name} | Encanto de Cuatro Patas`}
+  ogDescription={`${breedPuppies.length} cachorros ${breed.name} disponibles. Criados con amor, con garantía de salud y documentación completa.`}
 >
   <PageHeader
-    title={`Gatitos ${breed.name}`}
+    title={`Cachorros ${breed.name}`}
     subtitle={breed.description}
     breadcrumbs={[
       { label: 'Inicio', href: '/' },
@@ -39,26 +39,26 @@ const breedKittens = getKittensByBreed(breed.id);
     <div class="intro-container">
       <div class="intro-stats">
         <div class="stat-item">
-          <span class="stat-number">{breedKittens.length}</span>
-          <span class="stat-label">Gatitos Disponibles</span>
+          <span class="stat-number">{breedPuppies.length}</span>
+          <span class="stat-label">Cachorros Disponibles</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number">{breedKittens.filter(k => k.sex === 'Hembra').length}</span>
+          <span class="stat-number">{breedPuppies.filter(k => k.sex === 'Hembra').length}</span>
           <span class="stat-label">Hembras</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number">{breedKittens.filter(k => k.sex === 'Macho').length}</span>
+          <span class="stat-number">{breedPuppies.filter(k => k.sex === 'Macho').length}</span>
           <span class="stat-label">Machos</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number">{Math.min(...breedKittens.map(k => k.price)).toLocaleString('de-DE')} &euro;</span>
+          <span class="stat-number">{Math.min(...breedPuppies.map(k => k.price)).toLocaleString('de-DE')} &euro;</span>
           <span class="stat-label">Desde</span>
         </div>
       </div>
     </div>
   </section>
 
-  <KittenCard kittens={breedKittens} />
+  <KittenCard puppies={breedPuppies} />
   <TestimonialsPreview />
   <ContactPopup />
 </BaseLayout>
@@ -86,7 +86,7 @@ const breedKittens = getKittensByBreed(breed.id);
 
   .stat-item {
     padding: 1rem;
-    background: #F0F4F8;
+    background: #F5F0FA;
     border-radius: 12px;
   }
 
@@ -94,7 +94,7 @@ const breedKittens = getKittensByBreed(breed.id);
     display: block;
     font-size: 1.5rem;
     font-weight: 800;
-    color: #1B2A4A;
+    color: #5C00B5;
     margin-bottom: 0.25rem;
   }
 

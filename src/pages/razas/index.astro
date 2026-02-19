@@ -3,32 +3,32 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import ContactPopup from '../../components/ContactPopup.astro';
 import { breeds } from '../../data/breeds';
-import { kittens } from '../../data/kittens';
+import { puppies } from '../../data/puppies';
 
 // Build detailed breed stats
 const breedData = breeds.map(breed => {
-  const breedKittens = kittens.filter(k => k.breed === breed.id);
+  const breedPuppies = puppies.filter(k => k.breed === breed.id);
   return {
     ...breed,
-    total: breedKittens.length,
-    males: breedKittens.filter(k => k.sex === 'Macho').length,
-    females: breedKittens.filter(k => k.sex === 'Hembra').length,
-    ages: [...new Set(breedKittens.map(k => k.age))],
-    minPrice: breedKittens.length > 0 ? Math.min(...breedKittens.map(k => k.price)) : 0,
+    total: breedPuppies.length,
+    males: breedPuppies.filter(k => k.sex === 'Macho').length,
+    females: breedPuppies.filter(k => k.sex === 'Hembra').length,
+    ages: [...new Set(breedPuppies.map(k => k.age))],
+    minPrice: breedPuppies.length > 0 ? Math.min(...breedPuppies.map(k => k.price)) : 0,
   };
 });
 ---
 
 <BaseLayout
-  title="Razas de Gatos | Criadero Castellano"
-  description="Descubre nuestras 11 razas de gatos disponibles. Desde el majestuoso Maine Coon hasta el elegante Azul Ruso. Gatitos de raza criados con amor en España."
-  keywords="razas de gatos, gatitos de raza, criadero de gatos España, Maine Coon, British Shorthair, Ragdoll, Persa, Sphynx"
-  ogTitle="Razas de Gatos | Criadero Castellano"
-  ogDescription="Explora nuestras razas de gatos disponibles. Gatitos sanos, socializados y con garantía de salud."
+  title="Razas de Cachorros | Encanto de Cuatro Patas"
+  description="Descubre nuestras 4 razas de cachorros disponibles: Shihpoo, Cavapoo, Maltipoo y Caniche Toy. Cachorros de raza criados con amor en España."
+  keywords="razas de cachorros, cachorros de raza, criadero de perros España, Shihpoo, Cavapoo, Maltipoo, Caniche Toy"
+  ogTitle="Razas de Cachorros | Encanto de Cuatro Patas"
+  ogDescription="Explora nuestras razas de cachorros disponibles. Cachorros sanos, socializados y con garantía de salud."
 >
   <PageHeader
     title="Nuestras Razas"
-    subtitle="Descubre las 11 razas de gatos que criamos con amor y dedicación en Criadero Castellano"
+    subtitle="Descubre las 4 razas de cachorros que criamos con amor y dedicación en Encanto de Cuatro Patas"
     breadcrumbs={[
       { label: 'Inicio', href: '/' },
       { label: 'Razas' }
@@ -38,7 +38,7 @@ const breedData = breeds.map(breed => {
   <section class="breeds-section">
     <div class="breeds-container">
       <div class="breeds-header">
-        <div class="total-badge">{kittens.length} gatitos disponibles en {breeds.length} razas</div>
+        <div class="total-badge">{puppies.length} cachorros disponibles en {breeds.length} razas</div>
       </div>
 
       <div class="breeds-grid">
@@ -47,7 +47,7 @@ const breedData = breeds.map(breed => {
             <div class="breed-image">
               <img src={breed.image} alt={breed.name} loading="lazy">
               <div class="image-overlay">
-                <span class="overlay-cta">Ver Gatitos</span>
+                <span class="overlay-cta">Ver Cachorros</span>
               </div>
               <div class="breed-badge">{breed.total} disponibles</div>
             </div>
@@ -60,7 +60,7 @@ const breedData = breeds.map(breed => {
               <div class="breed-stats">
                 <div class="stat">
                   <span class="stat-number">{breed.total}</span>
-                  <span class="stat-text">Gatitos</span>
+                  <span class="stat-text">Cachorros</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat">
@@ -87,13 +87,13 @@ const breedData = breeds.map(breed => {
                 </span>
                 <span class="tag">
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-                  Pedigrí FIFE
+                  Documentación Completa
                 </span>
               </div>
 
               <div class="breed-footer">
                 <span class="footer-link">
-                  Ver {breed.total} gatitos {breed.name}
+                  Ver {breed.total} cachorros {breed.name}
                   <svg viewBox="0 0 24 24" width="18" height="18"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z" fill="currentColor"/></svg>
                 </span>
               </div>
@@ -112,7 +112,7 @@ const breedData = breeds.map(breed => {
     display: block;
     font-family: var(--font-family, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif);
     padding: 2.5rem 1.5rem 4rem;
-    background: #F0F4F8;
+    background: #F5F0FA;
   }
 
   .breeds-container {
@@ -127,7 +127,7 @@ const breedData = breeds.map(breed => {
 
   .total-badge {
     display: inline-block;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.5rem 1.25rem;
     border-radius: 4px;
@@ -158,7 +158,7 @@ const breedData = breeds.map(breed => {
   .breed-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.14);
-    border-color: #2E8B8B;
+    border-color: #E8A838;
   }
 
   .breed-image {
@@ -188,7 +188,7 @@ const breedData = breeds.map(breed => {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(27, 42, 74, 0.5);
+    background: rgba(92, 0, 181, 0.5);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -215,7 +215,7 @@ const breedData = breeds.map(breed => {
     position: absolute;
     top: 0.75rem;
     left: 0.75rem;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.35rem 0.75rem;
     border-radius: 3px;
@@ -242,15 +242,15 @@ const breedData = breeds.map(breed => {
   .breed-name {
     font-size: 1.35rem;
     font-weight: 700;
-    color: #1B2A4A;
+    color: #5C00B5;
     margin: 0;
   }
 
   .breed-price {
     font-size: 0.8rem;
     font-weight: 700;
-    color: #2E8B8B;
-    background: #F0F4F8;
+    color: #E8A838;
+    background: #F5F0FA;
     padding: 0.3rem 0.6rem;
     border-radius: 3px;
     white-space: nowrap;
@@ -275,7 +275,7 @@ const breedData = breeds.map(breed => {
     display: block;
     font-size: 1.15rem;
     font-weight: 800;
-    color: #1B2A4A;
+    color: #5C00B5;
     line-height: 1.2;
   }
 
@@ -313,8 +313,8 @@ const breedData = breeds.map(breed => {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    background: #F0F4F8;
-    color: #1B2A4A;
+    background: #F5F0FA;
+    color: #5C00B5;
     padding: 0.3rem 0.6rem;
     border-radius: 3px;
     font-size: 0.7rem;
@@ -323,7 +323,7 @@ const breedData = breeds.map(breed => {
   }
 
   .tag svg {
-    color: #2E8B8B;
+    color: #E8A838;
   }
 
   .breed-footer {
@@ -335,7 +335,7 @@ const breedData = breeds.map(breed => {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    color: #2E8B8B;
+    color: #E8A838;
     font-size: 0.85rem;
     font-weight: 700;
     transition: gap 0.3s ease, color 0.3s ease;
@@ -343,7 +343,7 @@ const breedData = breeds.map(breed => {
 
   .breed-card:hover .footer-link {
     gap: 0.6rem;
-    color: #1B2A4A;
+    color: #5C00B5;
   }
 
   @media (max-width: 900px) {

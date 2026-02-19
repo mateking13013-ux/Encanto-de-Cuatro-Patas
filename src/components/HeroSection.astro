@@ -1,19 +1,19 @@
 ---
-// HeroSection component - Full-width hero with overlay text and multi-image grid
+// HeroSection component - Full-width hero with overlay text and puppy breed gallery
 ---
 
 <section class="hero">
   <div class="hero-main">
     <div class="hero-bg">
-      <img src="/images/gatitos/british-shorthair/liya.jpg" alt="Gatito British Shorthair" />
+      <img src="/images/cachorros/cavapoo/bella.jpg" alt="Cachorro Cavapoo" />
       <div class="hero-overlay"></div>
     </div>
 
     <div class="hero-container">
       <div class="hero-content">
-        <span class="hero-badge">Criadero Castellano — 11 Razas Disponibles</span>
-        <h1 class="hero-title">Gatitos de Raza<br><span class="highlight">Premium</span></h1>
-        <p class="hero-description">Criados con amor en un entorno familiar en España. Con garantía de salud, vacunados y listos para robarte el corazón.</p>
+        <span class="hero-badge">Encanto de Cuatro Patas — 4 Razas Disponibles</span>
+        <h1 class="hero-title">Cachorros de Raza<br><span class="highlight">Premium</span></h1>
+        <p class="hero-description">Cachorros criados con amor en un entorno familiar en España. Con garantía de salud, vacunados y listos para robarte el corazón.</p>
         <div class="hero-actions">
           <a href="/razas" class="btn-primary">Ver Razas</a>
           <a href="/contacto" class="btn-secondary">Contactar</a>
@@ -21,29 +21,21 @@
       </div>
 
       <div class="hero-gallery">
-        <div class="gallery-card card-1">
-          <img src="/images/gatitos/ragdoll/casandra.jpg" alt="Ragdoll" />
-          <span class="gallery-label">Ragdoll</span>
+        <div class="gallery-card">
+          <img src="/images/cachorros/shihpoo/chubbs.jpg" alt="Shihpoo" width="170" height="160" />
+          <span class="gallery-label">Shihpoo</span>
         </div>
-        <div class="gallery-card card-2">
-          <img src="/images/gatitos/maine-coon/enzo.jpg" alt="Maine Coon" />
-          <span class="gallery-label">Maine Coon</span>
+        <div class="gallery-card">
+          <img src="/images/cachorros/cavapoo/toby.jpg" alt="Cavapoo" width="170" height="160" />
+          <span class="gallery-label">Cavapoo</span>
         </div>
-        <div class="gallery-card card-3">
-          <img src="/images/gatitos/sphynx/alexia.jpg" alt="Sphynx" />
-          <span class="gallery-label">Sphynx</span>
+        <div class="gallery-card">
+          <img src="/images/cachorros/maltipoo/martha.jpg" alt="Maltipoo" width="170" height="160" />
+          <span class="gallery-label">Maltipoo</span>
         </div>
-        <div class="gallery-card card-4">
-          <img src="/images/gatitos/british-shorthair/benny.jpg" alt="British Shorthair" />
-          <span class="gallery-label">British Shorthair</span>
-        </div>
-        <div class="gallery-card card-5">
-          <img src="/images/gatitos/persa/alexandra.jpg" alt="Persa" />
-          <span class="gallery-label">Persa</span>
-        </div>
-        <div class="gallery-card card-6">
-          <img src="/images/gatitos/devon-rex/fiona.jpg" alt="Devon Rex" />
-          <span class="gallery-label">Devon Rex</span>
+        <div class="gallery-card">
+          <img src="/images/cachorros/caniche-toy/diamond.png" alt="Caniche Toy" width="170" height="160" />
+          <span class="gallery-label">Caniche Toy</span>
         </div>
       </div>
     </div>
@@ -109,7 +101,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(15, 27, 51, 0.92) 0%, rgba(27, 42, 74, 0.8) 50%, rgba(46, 139, 139, 0.6) 100%);
+    background: rgba(92, 0, 181, 0.85);
   }
 
   /* Content layout */
@@ -154,7 +146,7 @@
   }
 
   .highlight {
-    color: #4EADAD;
+    color: #F2C060;
   }
 
   .hero-description {
@@ -173,7 +165,7 @@
     display: inline-flex;
     align-items: center;
     background: white;
-    color: #1B2A4A;
+    color: #5C00B5;
     padding: 0.85rem 2rem;
     border-radius: 4px;
     font-size: 0.9rem;
@@ -185,7 +177,7 @@
   }
 
   .btn-primary:hover {
-    background: #4EADAD;
+    background: #F2C060;
     color: white;
     transform: translateY(-2px);
   }
@@ -213,18 +205,17 @@
     transform: translateY(-2px);
   }
 
-  /* Gallery cards - right side masonry */
+  /* Gallery cards - right side grid */
   .hero-gallery {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 0.6rem;
     width: 340px;
-    justify-content: flex-end;
   }
 
   .gallery-card {
     position: relative;
-    height: 130px;
+    height: 160px;
     border-radius: 4px;
     overflow: hidden;
     border: 2px solid rgba(255, 255, 255, 0.2);
@@ -232,16 +223,9 @@
   }
 
   .gallery-card:hover {
-    border-color: #4EADAD;
+    border-color: #F2C060;
     transform: scale(1.03);
   }
-
-  .card-1 { width: 55%; }
-  .card-2 { width: 40%; }
-  .card-3 { width: 38%; }
-  .card-4 { width: 57%; }
-  .card-5 { width: 48%; }
-  .card-6 { width: 47%; }
 
   .gallery-card img {
     width: 100%;
@@ -254,7 +238,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: linear-gradient(transparent, rgba(15, 27, 51, 0.85));
+    background: rgba(62, 0, 128, 0.85);
     color: white;
     padding: 1.5rem 0.6rem 0.4rem;
     font-size: 0.7rem;
@@ -265,7 +249,7 @@
 
   /* Trust bar */
   .trust-bar {
-    background: #1B2A4A;
+    background: #5C00B5;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
   }
 
@@ -292,7 +276,7 @@
   .trust-item svg {
     width: 18px;
     height: 18px;
-    color: #4EADAD;
+    color: #F2C060;
     flex-shrink: 0;
   }
 

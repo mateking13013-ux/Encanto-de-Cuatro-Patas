@@ -7,8 +7,8 @@ import { breeds } from '../data/breeds';
   <div class="contact-container">
     <div class="section-header">
       <span class="section-badge">Contacto</span>
-      <h2 class="section-title">¿Listo para Adoptar un <span>Gatito</span>?</h2>
-      <p class="section-subtitle">¿Tienes preguntas sobre nuestros gatitos de raza o estás listo para llevar uno a casa? ¡Nos encantaría saber de ti!</p>
+      <h2 class="section-title">¿Listo para Adoptar un <span>Cachorro</span>?</h2>
+      <p class="section-subtitle">¿Tienes preguntas sobre nuestros cachorros de raza o estás listo para llevar uno a casa? ¡Nos encantaría saber de ti!</p>
     </div>
 
     <div class="contact-grid">
@@ -16,8 +16,8 @@ import { breeds } from '../data/breeds';
         <h3 class="form-title">Formulario de Consulta</h3>
         <form class="contact-form" id="homeContactForm">
           <input type="hidden" name="access_key" value="72250639-6e41-40b9-a622-4db67b0a16ff">
-          <input type="hidden" name="subject" value="Nueva Consulta - Criadero Castellano">
-          <input type="hidden" name="from_name" value="Criadero Castellano">
+          <input type="hidden" name="subject" value="Nueva Consulta - Encanto de Cuatro Patas">
+          <input type="hidden" name="from_name" value="Encanto de Cuatro Patas">
 
           <div class="form-row">
             <div class="form-group">
@@ -60,7 +60,7 @@ import { breeds } from '../data/breeds';
 
           <div class="form-group">
             <label for="homeMessage">Mensaje</label>
-            <textarea id="homeMessage" name="message" placeholder="Cuéntanos sobre ti y por qué te gustaría adoptar un gatito..."></textarea>
+            <textarea id="homeMessage" name="message" placeholder="Cuéntanos sobre ti y por qué te gustaría adoptar un cachorro..."></textarea>
           </div>
 
           <button type="submit" class="btn-submit">
@@ -79,7 +79,7 @@ import { breeds } from '../data/breeds';
           </div>
           <div class="info-content">
             <h4>Correo Electrónico</h4>
-            <p><a href="mailto:criaderocastellano@gmail.com">criaderocastellano@gmail.com</a></p>
+            <p><a href="mailto:encantodecuatropatas@gmail.com">encantodecuatropatas@gmail.com</a></p>
           </div>
         </div>
 
@@ -105,7 +105,7 @@ import { breeds } from '../data/breeds';
 
         <div class="info-note">
           <h4>Nuestra Ubicación</h4>
-          <p>Somos un criadero familiar. Por la seguridad y privacidad de nuestra familia y nuestros gatitos, no publicamos nuestra dirección. Una vez nos contactes, compartiremos encantados nuestra ubicación y organizaremos una visita o entrega conveniente.</p>
+          <p>Somos un criadero familiar. Por la seguridad y privacidad de nuestra familia y nuestros cachorros, no publicamos nuestra dirección. Una vez nos contactes, compartiremos encantados nuestra ubicación y organizaremos una visita o entrega conveniente.</p>
         </div>
 
         <div class="info-breeds-card">
@@ -164,7 +164,7 @@ import { breeds } from '../data/breeds';
   .contact-section {
     display: block;
     font-family: var(--font-family, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif);
-    background: #F0F4F8;
+    background: #F5F0FA;
     padding: 4rem 1.5rem;
   }
 
@@ -180,7 +180,7 @@ import { breeds } from '../data/breeds';
 
   .section-badge {
     display: inline-block;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 0.4rem 1rem;
     border-radius: 50px;
@@ -197,7 +197,7 @@ import { breeds } from '../data/breeds';
   }
 
   .section-title span {
-    color: #1B2A4A;
+    color: #5C00B5;
   }
 
   .section-subtitle {
@@ -239,7 +239,7 @@ import { breeds } from '../data/breeds';
   .info-icon {
     width: 45px;
     height: 45px;
-    background: linear-gradient(135deg, #1B2A4A, #2E8B8B);
+    background: #5C00B5;
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -268,21 +268,21 @@ import { breeds } from '../data/breeds';
   }
 
   .info-content a {
-    color: #1B2A4A;
+    color: #5C00B5;
     text-decoration: none;
     font-weight: 500;
   }
 
   .info-content a:hover {
-    color: #2E8B8B;
+    color: #E8A838;
   }
 
   .info-note {
-    background: #F0F4F8;
+    background: #F5F0FA;
     border-radius: 12px;
     padding: 1.25rem;
     margin-top: 1rem;
-    border-left: 3px solid #1B2A4A;
+    border-left: 3px solid #5C00B5;
   }
 
   .info-note h4 {
@@ -310,7 +310,7 @@ import { breeds } from '../data/breeds';
   .info-breeds-card h4 {
     font-size: 1rem;
     font-weight: 600;
-    color: #1B2A4A;
+    color: #5C00B5;
     margin: 0 0 0.75rem;
   }
 
@@ -323,32 +323,32 @@ import { breeds } from '../data/breeds';
 
   .info-breed-tag {
     display: inline-block;
-    background: #F0F4F8;
-    color: #0F1B33;
+    background: #F5F0FA;
+    color: #3E0080;
     padding: 0.25rem 0.6rem;
     border-radius: 50px;
     font-size: 0.75rem;
     font-weight: 600;
-    border: 1px solid rgba(27, 42, 74, 0.15);
+    border: 1px solid rgba(92, 0, 181, 0.15);
     text-decoration: none;
     transition: all 0.2s ease;
   }
 
   .info-breed-tag:hover {
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
   }
 
   .info-breeds-link {
     display: inline-block;
-    color: #1B2A4A;
+    color: #5C00B5;
     font-size: 0.85rem;
     font-weight: 600;
     text-decoration: none;
   }
 
   .info-breeds-link:hover {
-    color: #2E8B8B;
+    color: #E8A838;
   }
 
   .contact-form-wrapper {
@@ -405,7 +405,7 @@ import { breeds } from '../data/breeds';
   .form-group select:focus,
   .form-group textarea:focus {
     outline: none;
-    border-color: #1B2A4A;
+    border-color: #5C00B5;
     background: white;
   }
 
@@ -419,7 +419,7 @@ import { breeds } from '../data/breeds';
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    background: #1B2A4A;
+    background: #5C00B5;
     color: white;
     padding: 1rem 2rem;
     border: none;
@@ -432,7 +432,7 @@ import { breeds } from '../data/breeds';
   }
 
   .btn-submit:hover {
-    background: #2E8B8B;
+    background: #E8A838;
     transform: translateY(-2px);
   }
 

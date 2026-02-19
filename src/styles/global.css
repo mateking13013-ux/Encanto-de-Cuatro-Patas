@@ -1,24 +1,24 @@
 /* ================================
-   Criadero Castellano
+   Encanto de Cuatro Patas
    Main Stylesheet
-   Deep Navy & Teal Theme
+   Purple & Gold Theme
 ================================ */
 
 /* CSS Custom Properties (Theme) */
 :root {
-  /* Primary Colors - Deep Navy */
-  --color-primary: #1B2A4A;
-  --color-primary-light: #2E8B8B;
-  --color-primary-dark: #0F1B33;
+  /* Primary Colors - Purple */
+  --color-primary: #5C00B5;
+  --color-primary-light: #7E2FD6;
+  --color-primary-dark: #3E0080;
 
-  /* Secondary Colors - Teal Accents */
-  --color-secondary: #2E8B8B;
-  --color-secondary-light: #4EADAD;
-  --color-secondary-dark: #245D5D;
+  /* Secondary Colors - Gold Accents */
+  --color-secondary: #E8A838;
+  --color-secondary-light: #F2C060;
+  --color-secondary-dark: #C88A1A;
 
   /* Accent Colors */
-  --color-gold: #3BA0A0;
-  --color-cream: #F0F4F8;
+  --color-gold: #D4A030;
+  --color-cream: #F5F0FA;
 
   /* Neutrals */
   --color-white: #FFFFFF;
@@ -92,7 +92,7 @@ body {
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.2;
   color: var(--color-black);
 }
@@ -165,14 +165,14 @@ img {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+  background: var(--color-primary);
   color: var(--color-white);
-  box-shadow: 0 4px 15px rgba(27, 42, 74, 0.3);
+  box-shadow: 0 4px 15px rgba(92, 0, 181, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(27, 42, 74, 0.4);
+  box-shadow: 0 8px 25px rgba(92, 0, 181, 0.4);
   color: var(--color-white);
 }
 

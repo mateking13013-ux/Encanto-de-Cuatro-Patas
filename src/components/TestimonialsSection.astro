@@ -1,52 +1,14 @@
 ---
 // TestimonialsSection component
-import { testimonials, testimonialImages } from '../data/testimonials';
-
-// Split images into 3 rows for scrolling
-const row1 = testimonialImages.slice(0, 7);
-const row2 = testimonialImages.slice(7, 14);
-const row3 = testimonialImages.slice(14, 20);
+import { testimonials } from '../data/testimonials';
 ---
 
 <section class="testimonials-section" id="testimonials">
   <div class="testimonials-container">
     <div class="section-header">
-      <span class="section-badge">Familias Felinas Felices</span>
+      <span class="section-badge">Familias Caninas Felices</span>
       <h2 class="section-title">Lo Que Dicen Nuestras Familias</h2>
       <p class="section-subtitle">Historias reales de familias que encontraron su compañero perfecto con nosotros.</p>
-    </div>
-
-    <!-- Scrolling Image Gallery -->
-    <div class="scroll-gallery">
-      <div class="scroll-row scroll-row-1">
-        <div class="scroll-track">
-          {[...row1, ...row1].map((img) => (
-            <div class="scroll-item">
-              <img src={img} alt="Familia feliz con su gatito" loading="lazy">
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div class="scroll-row scroll-row-2">
-        <div class="scroll-track scroll-track-reverse">
-          {[...row2, ...row2].map((img) => (
-            <div class="scroll-item">
-              <img src={img} alt="Familia feliz con su gatito" loading="lazy">
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div class="scroll-row scroll-row-3">
-        <div class="scroll-track">
-          {[...row3, ...row3].map((img) => (
-            <div class="scroll-item">
-              <img src={img} alt="Familia feliz con su gatito" loading="lazy">
-            </div>
-          ))}
-        </div>
-      </div>
     </div>
 
     <!-- Testimonials Masonry Grid -->
@@ -54,9 +16,6 @@ const row3 = testimonialImages.slice(14, 20);
       {testimonials.map((testimonial, index) => (
         <div class={`testimonial-card card-${(index % 3) + 1}`}>
           <div class="testimonial-header">
-            <div class="customer-avatar">
-              <img src={testimonial.image} alt={testimonial.kittenName} loading="lazy">
-            </div>
             <div class="customer-info">
               <h4 class="customer-name">{testimonial.name}</h4>
               <p class="customer-location">{testimonial.location}</p>
@@ -68,9 +27,9 @@ const row3 = testimonialImages.slice(14, 20);
             </div>
           </div>
           <p class="testimonial-text">"{testimonial.text}"</p>
-          <span class="kitten-tag">
+          <span class="puppy-tag">
             <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-            Adoptó a {testimonial.kittenName}
+            Adoptó a {testimonial.puppyName}
           </span>
         </div>
       ))}
@@ -82,7 +41,7 @@ const row3 = testimonialImages.slice(14, 20);
   .testimonials-section {
     display: block;
     font-family: var(--font-family, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif);
-    background: linear-gradient(135deg, #1B2A4A 0%, #0F1B33 100%);
+    background: #5C00B5;
     padding: 4rem 1.5rem;
     position: relative;
     overflow: hidden;
@@ -138,79 +97,6 @@ const row3 = testimonialImages.slice(14, 20);
     margin: 0 auto;
   }
 
-  /* Scrolling Gallery */
-  .scroll-gallery {
-    margin-bottom: 3rem;
-    overflow: hidden;
-    mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
-    -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
-  }
-
-  .scroll-row {
-    overflow: hidden;
-    margin-bottom: 1rem;
-  }
-
-  .scroll-row:last-child {
-    margin-bottom: 0;
-  }
-
-  .scroll-track {
-    display: flex;
-    gap: 1rem;
-    width: max-content;
-  }
-
-  .scroll-row-1 .scroll-track {
-    animation: scrollLeft 35s linear infinite;
-  }
-
-  .scroll-row-2 .scroll-track {
-    animation: scrollRight 45s linear infinite;
-  }
-
-  .scroll-row-3 .scroll-track {
-    animation: scrollLeft 25s linear infinite;
-  }
-
-  @keyframes scrollLeft {
-    0% {
-      transform: translateX(0);
-    }
-    100% {
-      transform: translateX(-50%);
-    }
-  }
-
-  @keyframes scrollRight {
-    0% {
-      transform: translateX(-50%);
-    }
-    100% {
-      transform: translateX(0);
-    }
-  }
-
-  .scroll-item {
-    flex-shrink: 0;
-    width: 220px;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-  }
-
-  .scroll-item img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s ease;
-  }
-
-  .scroll-item:hover img {
-    transform: scale(1.05);
-  }
-
   /* Testimonials Masonry Grid */
   .testimonials-masonry {
     columns: 3;
@@ -231,21 +117,6 @@ const row3 = testimonialImages.slice(14, 20);
     align-items: center;
     gap: 1rem;
     margin-bottom: 1rem;
-  }
-
-  .customer-avatar {
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 3px solid #1B2A4A;
-    flex-shrink: 0;
-  }
-
-  .customer-avatar img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
   }
 
   .customer-info {
@@ -286,22 +157,22 @@ const row3 = testimonialImages.slice(14, 20);
     font-style: italic;
   }
 
-  .kitten-tag {
+  .puppy-tag {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    background: #F0F4F8;
+    background: #F5F0FA;
     padding: 0.4rem 0.9rem;
     border-radius: 50px;
     font-size: 0.8rem;
-    color: #1B2A4A;
+    color: #5C00B5;
     font-weight: 600;
   }
 
-  .kitten-tag svg {
+  .puppy-tag svg {
     width: 14px;
     height: 14px;
-    fill: #1B2A4A;
+    fill: #5C00B5;
   }
 
   @media (max-width: 1100px) {
@@ -311,14 +182,6 @@ const row3 = testimonialImages.slice(14, 20);
   }
 
   @media (max-width: 768px) {
-    .scroll-item {
-      width: 180px;
-    }
-
-    .scroll-item img {
-      height: 130px;
-    }
-
     .testimonials-masonry {
       columns: 1;
       max-width: 500px;
@@ -335,26 +198,9 @@ const row3 = testimonialImages.slice(14, 20);
       font-size: 1.75rem;
     }
 
-    .scroll-item {
-      width: 150px;
-    }
-
-    .scroll-item img {
-      height: 110px;
-    }
-
-    .scroll-row {
-      margin-bottom: 0.75rem;
-    }
-
     .testimonial-card {
       padding: 1.25rem;
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .scroll-track {
-      animation-play-state: paused !important;
-    }
-  }
 </style>
