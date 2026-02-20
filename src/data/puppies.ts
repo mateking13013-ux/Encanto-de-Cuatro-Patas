@@ -51,7 +51,7 @@ export const puppies: Puppy[] = [
     name: 'Tinny',
     breed: 'shihpoo',
     breedName: 'Shihpoo',
-    image: '/images/cachorros/shihpoo/tinny.jpg',
+    image: '/images/cachorros/shihpoo/tinny.webp',
     sex: 'Macho',
     weight: 'De 3,6 a 7,2 kg de adulto',
     status: 'Disponible',
@@ -62,7 +62,7 @@ export const puppies: Puppy[] = [
     name: 'Imperial',
     breed: 'shihpoo',
     breedName: 'Shihpoo',
-    image: '/images/cachorros/shihpoo/imperial.jpg',
+    image: '/images/cachorros/shihpoo/imperial.webp',
     sex: 'Hembra',
     weight: 'De 3,6 a 7,2 kg de adulto',
     status: 'Disponible',
@@ -277,7 +277,7 @@ export const puppies: Puppy[] = [
   },
 
   // =====================
-  // Caniche Toy (5)
+  // Caniche Toy (6)
   // =====================
   {
     name: 'Diamond',
@@ -333,6 +333,17 @@ export const puppies: Puppy[] = [
     status: 'Disponible',
     price: 900,
     description: 'Steffie es una Caniche Toy preciosa con un porte elegante y una personalidad encantadora. Es cariñosa, leal y se adapta perfectamente a cualquier rutina familiar. Su inteligencia excepcional y su naturaleza afectuosa la hacen una compañera inigualable.',
+  },
+  {
+    name: 'Sara',
+    breed: 'caniche-toy',
+    breedName: 'Caniche Toy',
+    image: '/images/cachorros/caniche-toy/sara.jpg',
+    sex: 'Hembra',
+    weight: 'De 2,2 a 3,6 kg de adulto',
+    status: 'Disponible',
+    price: 900,
+    description: 'Sara es una Caniche Toy adorable con un pelaje rizado de color albaricoque y una personalidad encantadora. Es dulce, cariñosa y le encanta acurrucarse con su familia. Su tamaño Tiny e Imperial la hace perfecta para cualquier hogar.',
   },
 ];
 
